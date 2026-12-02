@@ -1,64 +1,64 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T06:47:11",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T06:47:17",
   "groups": {
     "server": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "group": "server",
       "title": "伺服器產業",
       "base_currency": "USD",
-      "total_market_cap": 17053597320233.86,
-      "total_change_pct": 1.9713191169263904,
+      "total_market_cap": 17254676078412.354,
+      "total_change_pct": 1.2149486192747387,
       "top_gainers": [
         {
-          "name": "Google",
-          "ticker": "GOOGL",
-          "change_pct": 7.346527798511169,
-          "last_close": 295.1600036621094,
+          "name": "AMD",
+          "ticker": "AMD",
+          "change_pct": 8.3968426598333,
+          "last_close": 463.70001220703125,
           "currency": "USD",
-          "price_display": "$295.16"
+          "price_display": "$463.70"
         },
         {
-          "name": "HPE",
-          "ticker": "HPE",
-          "change_pct": 4.420026376366646,
-          "last_close": 44.650001525878906,
+          "name": "SuperMicro",
+          "ticker": "SMCI",
+          "change_pct": 7.779640120700354,
+          "last_close": 25.6299991607666,
           "currency": "USD",
-          "price_display": "$44.65"
+          "price_display": "$25.63"
         },
         {
-          "name": "勤誠",
-          "ticker": "8210.TW",
-          "change_pct": 3.6585365853658534,
-          "last_close": 510.0,
-          "currency": "TWD",
-          "price_display": "NT$510.00"
+          "name": "Dell",
+          "ticker": "DELL",
+          "change_pct": 7.49391483755569,
+          "last_close": 353.010009765625,
+          "currency": "USD",
+          "price_display": "$353.01"
         }
       ],
       "top_losers": [
         {
           "name": "緯穎",
           "ticker": "6669.TW",
-          "change_pct": -4.322766570605188,
-          "last_close": 1660.0,
+          "change_pct": -6.325301204819277,
+          "last_close": 1555.0,
           "currency": "TWD",
-          "price_display": "NT$1,660.00"
+          "price_display": "NT$1,555.00"
+        },
+        {
+          "name": "勤誠",
+          "ticker": "8210.TW",
+          "change_pct": -3.6274509803921573,
+          "last_close": 491.5,
+          "currency": "TWD",
+          "price_display": "NT$491.50"
         },
         {
           "name": "Microsoft",
           "ticker": "MSFT",
-          "change_pct": -1.1463921733821953,
-          "last_close": 487.20001220703125,
+          "change_pct": -2.4096922121923736,
+          "last_close": 475.4599914550781,
           "currency": "USD",
-          "price_display": "$487.20"
-        },
-        {
-          "name": "英業達",
-          "ticker": "2356.TW",
-          "change_pct": -0.5896226202902661,
-          "last_close": 42.150001525878906,
-          "currency": "TWD",
-          "price_display": "NT$42.15"
+          "price_display": "$475.46"
         }
       ],
       "all": [
@@ -66,231 +66,231 @@
           "name": "NVIDIA",
           "ticker": "NVDA",
           "category": "美系芯片",
-          "change_pct": 1.3688600461160356,
-          "last_close": 152.5500030517578,
+          "change_pct": 2.7007505963730796,
+          "last_close": 156.6699981689453,
           "currency": "USD",
-          "price_display": "$152.55",
-          "market_cap": 3683624943616.0
+          "price_display": "$156.67",
+          "market_cap": 3783110426624.0
         },
         {
           "name": "Google",
           "ticker": "GOOGL",
           "category": "美系雲端",
-          "change_pct": 7.346527798511169,
-          "last_close": 295.1600036621094,
+          "change_pct": 1.6330150645127903,
+          "last_close": 299.9800109863281,
           "currency": "USD",
-          "price_display": "$295.16",
-          "market_cap": 3628696862720.0
+          "price_display": "$299.98",
+          "market_cap": 3687892647936.0
         },
         {
           "name": "Microsoft",
           "ticker": "MSFT",
           "category": "美系雲端",
-          "change_pct": -1.1463921733821953,
-          "last_close": 487.20001220703125,
+          "change_pct": -2.4096922121923736,
+          "last_close": 475.4599914550781,
           "currency": "USD",
-          "price_display": "$487.20",
-          "market_cap": 3618042019840.0
+          "price_display": "$475.46",
+          "market_cap": 3530858430464.0
         },
         {
           "name": "Amazon",
           "ticker": "AMZN",
           "category": "美系雲端",
-          "change_pct": 1.8180368353371754,
-          "last_close": 258.739990234375,
+          "change_pct": 1.4454745664036295,
+          "last_close": 262.4800109863281,
           "currency": "USD",
-          "price_display": "$258.74",
-          "market_cap": 2797791084544.0
+          "price_display": "$262.48",
+          "market_cap": 2838232563712.0
         },
         {
           "name": "台積電",
           "ticker": "2330.TW",
           "category": "晶圓代工",
-          "change_pct": 0.0,
-          "last_close": 2280.0,
+          "change_pct": 1.3157894736842104,
+          "last_close": 2310.0,
           "currency": "TWD",
-          "price_display": "NT$2,280.00",
-          "market_cap": 1799378898234.375
+          "price_display": "NT$2,310.00",
+          "market_cap": 1817578984755.5312
         },
         {
           "name": "AMD",
           "ticker": "AMD",
           "category": "美系芯片",
-          "change_pct": 0.7631766545348262,
-          "last_close": 427.7799987792969,
+          "change_pct": 8.3968426598333,
+          "last_close": 463.70001220703125,
           "currency": "USD",
-          "price_display": "$427.78",
-          "market_cap": 708003954688.0
+          "price_display": "$463.70",
+          "market_cap": 767453954048.0
         },
         {
           "name": "Oracle",
           "ticker": "ORCL",
           "category": "美系雲端",
-          "change_pct": 3.089709019742065,
-          "last_close": 110.44000244140625,
+          "change_pct": -1.0956166766789228,
+          "last_close": 109.2300033569336,
           "currency": "USD",
-          "price_display": "$110.44",
-          "market_cap": 344319688704.0
+          "price_display": "$109.23",
+          "market_cap": 340547272704.0
         },
         {
           "name": "Dell",
           "ticker": "DELL",
           "category": "美系伺服器",
-          "change_pct": 3.6092891058231906,
-          "last_close": 328.3999938964844,
+          "change_pct": 7.49391483755569,
+          "last_close": 353.010009765625,
           "currency": "USD",
-          "price_display": "$328.40",
-          "market_cap": 208800890880.0
+          "price_display": "$353.01",
+          "market_cap": 224448266240.0
         },
         {
           "name": "鴻海",
           "ticker": "2317.TW",
           "category": "台廠ODM",
-          "change_pct": -0.43956043956043955,
-          "last_close": 226.5,
+          "change_pct": -1.1037527593818985,
+          "last_close": 224.0,
           "currency": "TWD",
-          "price_display": "NT$226.50",
-          "market_cap": 97015141286.56006
+          "price_display": "NT$224.00",
+          "market_cap": 95656139165.38281
         },
         {
           "name": "HPE",
           "ticker": "HPE",
           "category": "美系伺服器",
-          "change_pct": 4.420026376366646,
-          "last_close": 44.650001525878906,
+          "change_pct": 4.524068474881522,
+          "last_close": 46.66999816894531,
           "currency": "USD",
-          "price_display": "$44.65",
-          "market_cap": 58759401472.0
+          "price_display": "$46.67",
+          "market_cap": 61417717760.0
         },
         {
           "name": "廣達",
           "ticker": "2382.TW",
           "category": "台廠ODM",
-          "change_pct": -0.36036036036036034,
-          "last_close": 276.5,
+          "change_pct": -1.0849909584086799,
+          "last_close": 273.5,
           "currency": "TWD",
-          "price_display": "NT$276.50",
-          "market_cap": 34496385965.667725
+          "price_display": "NT$273.50",
+          "market_cap": 34019611431.620117
         },
         {
           "name": "緯穎",
           "ticker": "6669.TW",
           "category": "台廠ODM",
-          "change_pct": -4.322766570605188,
-          "last_close": 1660.0,
+          "change_pct": -6.325301204819277,
+          "last_close": 1555.0,
           "currency": "TWD",
-          "price_display": "NT$1,660.00",
-          "market_cap": 29504335695.388794
+          "price_display": "NT$1,555.00",
+          "market_cap": 27555080843.871582
         },
         {
           "name": "緯創",
           "ticker": "3231.TW",
           "category": "台廠ODM",
-          "change_pct": 0.0,
-          "last_close": 167.0,
+          "change_pct": -1.1976047904191618,
+          "last_close": 165.0,
           "currency": "TWD",
-          "price_display": "NT$167.00",
-          "market_cap": 17431559743.728638
+          "price_display": "NT$165.00",
+          "market_cap": 17171064684.823242
         },
         {
           "name": "SuperMicro",
           "ticker": "SMCI",
           "category": "美系伺服器",
-          "change_pct": 0.08417700997898143,
-          "last_close": 23.780000686645508,
+          "change_pct": 7.779640120700354,
+          "last_close": 25.6299991607666,
           "currency": "USD",
-          "price_display": "$23.78",
-          "market_cap": 15676428288.0
+          "price_display": "$25.63",
+          "market_cap": 16892701696.0
         },
         {
           "name": "技嘉",
           "ticker": "2376.TW",
           "category": "台廠零組件",
-          "change_pct": -0.18484288354898337,
-          "last_close": 270.0,
+          "change_pct": -1.6666666666666667,
+          "last_close": 265.5,
           "currency": "TWD",
-          "price_display": "NT$270.00",
-          "market_cap": 5504427815.097809
+          "price_display": "NT$265.50",
+          "market_cap": 5396428783.020752
         },
         {
           "name": "英業達",
           "ticker": "2356.TW",
           "category": "台廠零組件",
-          "change_pct": -0.5896226202902661,
-          "last_close": 42.150001525878906,
+          "change_pct": -0.3558754933539197,
+          "last_close": 42.0,
           "currency": "TWD",
-          "price_display": "NT$42.15",
-          "market_cap": 4601846429.355621
+          "price_display": "NT$42.00",
+          "market_cap": 4571695847.887695
         },
         {
           "name": "勤誠",
           "ticker": "8210.TW",
           "category": "台廠零組件",
-          "change_pct": 3.6585365853658534,
-          "last_close": 510.0,
+          "change_pct": -3.6274509803921573,
+          "last_close": 491.5,
           "currency": "TWD",
-          "price_display": "NT$510.00",
-          "market_cap": 1949450311.6855621
+          "price_display": "NT$491.50",
+          "market_cap": 1873091716.21521
         }
       ]
     },
     "foxconn": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "group": "foxconn",
       "title": "鴻海集團 + 轉投資",
       "base_currency": "TWD",
-      "total_market_cap": 8397256617194.847,
-      "total_change_pct": -1.9177558062259483,
+      "total_market_cap": 8448849337649.102,
+      "total_change_pct": 0.5188329669294803,
       "top_gainers": [
         {
-          "name": "訊芯-KY",
-          "ticker": "6451.TW",
-          "change_pct": 9.88235294117647,
-          "last_close": 233.5,
+          "name": "鴻準",
+          "ticker": "2354.TW",
+          "change_pct": 2.742614335889395,
+          "last_close": 48.70000076293945,
           "currency": "TWD",
-          "price_display": "NT$233.50"
-        },
-        {
-          "name": "臻鼎-KY",
-          "ticker": "4958.TW",
-          "change_pct": 6.955380577427822,
-          "last_close": 407.5,
-          "currency": "TWD",
-          "price_display": "NT$407.50"
-        },
-        {
-          "name": "富鼎",
-          "ticker": "8261.TW",
-          "change_pct": 5.092592592592593,
-          "last_close": 113.5,
-          "currency": "TWD",
-          "price_display": "NT$113.50"
-        }
-      ],
-      "top_losers": [
-        {
-          "name": "工業富聯FII",
-          "ticker": "601138.SS",
-          "change_pct": -4.127537348459717,
-          "last_close": 43.900001525878906,
-          "currency": "CNY",
-          "price_display": "¥43.90"
+          "price_display": "NT$48.70"
         },
         {
           "name": "鴻騰精密FIT",
           "ticker": "6088.HK",
-          "change_pct": -3.354294508425373,
-          "last_close": 2.305000066757202,
+          "change_pct": 2.59179012079943,
+          "last_close": 2.375,
           "currency": "HKD",
-          "price_display": "HK$2.31"
+          "price_display": "HK$2.38"
         },
         {
-          "name": "Sharp夏普",
-          "ticker": "6753.T",
-          "change_pct": -1.3824884792626728,
-          "last_close": 428.0,
-          "currency": "JPY",
-          "price_display": "¥428"
+          "name": "工業富聯FII",
+          "ticker": "601138.SS",
+          "change_pct": 1.8459378734662861,
+          "last_close": 44.689998626708984,
+          "currency": "CNY",
+          "price_display": "¥44.69"
+        }
+      ],
+      "top_losers": [
+        {
+          "name": "富鼎",
+          "ticker": "8261.TW",
+          "change_pct": -3.9647577092511015,
+          "last_close": 109.0,
+          "currency": "TWD",
+          "price_display": "NT$109.00"
+        },
+        {
+          "name": "乙盛-KY",
+          "ticker": "5243.TW",
+          "change_pct": -3.260874973578155,
+          "last_close": 80.0999984741211,
+          "currency": "TWD",
+          "price_display": "NT$80.10"
+        },
+        {
+          "name": "帆宣",
+          "ticker": "6196.TW",
+          "change_pct": -2.546916890080429,
+          "last_close": 363.5,
+          "currency": "TWD",
+          "price_display": "NT$363.50"
         }
       ],
       "all": [
@@ -298,201 +298,201 @@
           "name": "工業富聯FII",
           "ticker": "601138.SS",
           "category": "海外子公司",
-          "change_pct": -4.127537348459717,
-          "last_close": 43.900001525878906,
+          "change_pct": 1.8459378734662861,
+          "last_close": 44.689998626708984,
           "currency": "CNY",
-          "price_display": "¥43.90",
-          "market_cap": 4309345963248.1875
+          "price_display": "¥44.69",
+          "market_cap": 4396648944764.0625
         },
         {
           "name": "鴻海",
           "ticker": "2317.TW",
           "category": "母公司",
-          "change_pct": -0.43956043956043955,
-          "last_close": 226.5,
+          "change_pct": -1.1037527593818985,
+          "last_close": 224.0,
           "currency": "TWD",
-          "price_display": "NT$226.50",
-          "market_cap": 3187820724224.0
+          "price_display": "NT$224.00",
+          "market_cap": 3152634970112.0
         },
         {
           "name": "臻鼎-KY",
           "ticker": "4958.TW",
           "category": "直系子公司",
-          "change_pct": 6.955380577427822,
-          "last_close": 407.5,
+          "change_pct": 0.1226993865030675,
+          "last_close": 408.0,
           "currency": "TWD",
-          "price_display": "NT$407.50",
-          "market_cap": 461513129984.0
+          "price_display": "NT$408.00",
+          "market_cap": 462079426560.0
         },
         {
           "name": "帆宣",
           "ticker": "6196.TW",
           "category": "轉投資",
-          "change_pct": 1.7735334242837655,
-          "last_close": 373.0,
+          "change_pct": -2.546916890080429,
+          "last_close": 363.5,
           "currency": "TWD",
-          "price_display": "NT$373.00",
-          "market_cap": 82182914048.0
+          "price_display": "NT$363.50",
+          "market_cap": 80089784320.0
         },
         {
           "name": "鴻騰精密FIT",
           "ticker": "6088.HK",
           "category": "海外子公司",
-          "change_pct": -3.354294508425373,
-          "last_close": 2.305000066757202,
+          "change_pct": 2.59179012079943,
+          "last_close": 2.375,
           "currency": "HKD",
-          "price_display": "HK$2.31",
-          "market_cap": 68870433797.15918
+          "price_display": "HK$2.38",
+          "market_cap": 71176590500.27344
         },
         {
           "name": "鴻準",
           "ticker": "2354.TW",
           "category": "直系子公司",
-          "change_pct": 0.5302226763720976,
-          "last_close": 47.400001525878906,
+          "change_pct": 2.742614335889395,
+          "last_close": 48.70000076293945,
           "currency": "TWD",
-          "price_display": "NT$47.40",
-          "market_cap": 66809597952.0
+          "price_display": "NT$48.70",
+          "market_cap": 68641931264.0
         },
         {
           "name": "Sharp夏普",
           "ticker": "6753.T",
           "category": "轉投資",
-          "change_pct": -1.3824884792626728,
-          "last_close": 428.0,
+          "change_pct": -1.1682242990654206,
+          "last_close": 423.0,
           "currency": "JPY",
-          "price_display": "¥428",
-          "market_cap": 56497689589.5
+          "price_display": "¥423",
+          "market_cap": 55700341776.76611
         },
         {
           "name": "樺漢",
           "ticker": "6414.TW",
           "category": "直系子公司",
-          "change_pct": 2.8846153846153846,
-          "last_close": 321.0,
+          "change_pct": -0.778816199376947,
+          "last_close": 318.5,
           "currency": "TWD",
-          "price_display": "NT$321.00",
-          "market_cap": 47562653696.0
+          "price_display": "NT$318.50",
+          "market_cap": 47192227840.0
         },
         {
           "name": "訊芯-KY",
           "ticker": "6451.TW",
           "category": "轉投資",
-          "change_pct": 9.88235294117647,
-          "last_close": 233.5,
+          "change_pct": -0.8565310492505354,
+          "last_close": 231.5,
           "currency": "TWD",
-          "price_display": "NT$233.50",
-          "market_cap": 27217461248.0
+          "price_display": "NT$231.50",
+          "market_cap": 26984335360.0
         },
         {
           "name": "京鼎",
           "ticker": "3413.TW",
           "category": "直系子公司",
-          "change_pct": 2.569593147751606,
-          "last_close": 239.5,
+          "change_pct": -0.20876826722338201,
+          "last_close": 239.0,
           "currency": "TWD",
-          "price_display": "NT$239.50",
-          "market_cap": 26674552832.0
+          "price_display": "NT$239.00",
+          "market_cap": 26618863616.0
         },
         {
           "name": "廣宇",
           "ticker": "2328.TW",
           "category": "直系子公司",
-          "change_pct": 3.5851512246643775,
-          "last_close": 40.45000076293945,
+          "change_pct": -1.8541408797380168,
+          "last_close": 39.70000076293945,
           "currency": "TWD",
-          "price_display": "NT$40.45",
-          "market_cap": 20967106560.0
+          "price_display": "NT$39.70",
+          "market_cap": 20578347008.0
         },
         {
           "name": "正崴",
           "ticker": "2392.TW",
           "category": "轉投資",
-          "change_pct": 3.8525949877178887,
-          "last_close": 31.0,
+          "change_pct": -2.0967729630008822,
+          "last_close": 30.350000381469727,
           "currency": "TWD",
-          "price_display": "NT$31.00",
-          "market_cap": 14347542528.0
+          "price_display": "NT$30.35",
+          "market_cap": 14046706688.0
         },
         {
           "name": "乙盛-KY",
           "ticker": "5243.TW",
           "category": "轉投資",
-          "change_pct": 3.2419029955743808,
-          "last_close": 82.80000305175781,
+          "change_pct": -3.260874973578155,
+          "last_close": 80.0999984741211,
           "currency": "TWD",
-          "price_display": "NT$82.80",
-          "market_cap": 13954194432.0
+          "price_display": "NT$80.10",
+          "market_cap": 13499165696.0
         },
         {
           "name": "富鼎",
           "ticker": "8261.TW",
           "category": "直系子公司",
-          "change_pct": 5.092592592592593,
-          "last_close": 113.5,
+          "change_pct": -3.9647577092511015,
+          "last_close": 109.0,
           "currency": "TWD",
-          "price_display": "NT$113.50",
-          "market_cap": 13492653056.0
+          "price_display": "NT$109.00",
+          "market_cap": 12957702144.0
         }
       ]
     },
     "peers": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "group": "peers",
       "title": "鴻海同業",
       "base_currency": "TWD",
-      "total_market_cap": 6358940876800.0,
-      "total_change_pct": -0.9732349997808313,
+      "total_market_cap": 6236223332352.0,
+      "total_change_pct": -1.9298419274360687,
       "top_gainers": [
         {
-          "name": "和碩",
-          "ticker": "4938.TW",
-          "change_pct": 0.3504708611046419,
-          "last_close": 85.9000015258789,
+          "name": "英業達",
+          "ticker": "2356.TW",
+          "change_pct": -0.3558754933539197,
+          "last_close": 42.0,
           "currency": "TWD",
-          "price_display": "NT$85.90"
-        },
-        {
-          "name": "緯創",
-          "ticker": "3231.TW",
-          "change_pct": 0.0,
-          "last_close": 167.0,
-          "currency": "TWD",
-          "price_display": "NT$167.00"
+          "price_display": "NT$42.00"
         },
         {
           "name": "廣達",
           "ticker": "2382.TW",
-          "change_pct": -0.36036036036036034,
-          "last_close": 276.5,
+          "change_pct": -1.0849909584086799,
+          "last_close": 273.5,
           "currency": "TWD",
-          "price_display": "NT$276.50"
+          "price_display": "NT$273.50"
+        },
+        {
+          "name": "鴻海",
+          "ticker": "2317.TW",
+          "change_pct": -1.1037527593818985,
+          "last_close": 224.0,
+          "currency": "TWD",
+          "price_display": "NT$224.00"
         }
       ],
       "top_losers": [
         {
           "name": "緯穎",
           "ticker": "6669.TW",
-          "change_pct": -4.322766570605188,
-          "last_close": 1660.0,
+          "change_pct": -6.325301204819277,
+          "last_close": 1555.0,
           "currency": "TWD",
-          "price_display": "NT$1,660.00"
+          "price_display": "NT$1,555.00"
         },
         {
-          "name": "英業達",
-          "ticker": "2356.TW",
-          "change_pct": -0.5896226202902661,
-          "last_close": 42.150001525878906,
+          "name": "仁寶",
+          "ticker": "2324.TW",
+          "change_pct": -2.4208551556627333,
+          "last_close": 26.200000762939453,
           "currency": "TWD",
-          "price_display": "NT$42.15"
+          "price_display": "NT$26.20"
         },
         {
-          "name": "鴻海",
-          "ticker": "2317.TW",
-          "change_pct": -0.43956043956043955,
-          "last_close": 226.5,
+          "name": "和碩",
+          "ticker": "4938.TW",
+          "change_pct": -1.6298038428522388,
+          "last_close": 84.5,
           "currency": "TWD",
-          "price_display": "NT$226.50"
+          "price_display": "NT$84.50"
         }
       ],
       "all": [
@@ -500,131 +500,131 @@
           "name": "鴻海",
           "ticker": "2317.TW",
           "category": "ODM 龍頭",
-          "change_pct": -0.43956043956043955,
-          "last_close": 226.5,
+          "change_pct": -1.1037527593818985,
+          "last_close": 224.0,
           "currency": "TWD",
-          "price_display": "NT$226.50",
-          "market_cap": 3187820724224.0
+          "price_display": "NT$224.00",
+          "market_cap": 3152634970112.0
         },
         {
           "name": "廣達",
           "ticker": "2382.TW",
           "category": "筆電/伺服器 ODM",
-          "change_pct": -0.36036036036036034,
-          "last_close": 276.5,
+          "change_pct": -1.0849909584086799,
+          "last_close": 273.5,
           "currency": "TWD",
-          "price_display": "NT$276.50",
-          "market_cap": 1133516816384.0
+          "price_display": "NT$273.50",
+          "market_cap": 1121218330624.0
         },
         {
           "name": "緯穎",
           "ticker": "6669.TW",
           "category": "雲端伺服器",
-          "change_pct": -4.322766570605188,
-          "last_close": 1660.0,
+          "change_pct": -6.325301204819277,
+          "last_close": 1555.0,
           "currency": "TWD",
-          "price_display": "NT$1,660.00",
-          "market_cap": 969483026432.0
+          "price_display": "NT$1,555.00",
+          "market_cap": 908160335872.0
         },
         {
           "name": "緯創",
           "ticker": "3231.TW",
           "category": "筆電/伺服器 ODM",
-          "change_pct": 0.0,
-          "last_close": 167.0,
+          "change_pct": -1.1976047904191618,
+          "last_close": 165.0,
           "currency": "TWD",
-          "price_display": "NT$167.00",
-          "market_cap": 572783656960.0
+          "price_display": "NT$165.00",
+          "market_cap": 565923938304.0
         },
         {
           "name": "和碩",
           "ticker": "4938.TW",
           "category": "消費電子 EMS",
-          "change_pct": 0.3504708611046419,
-          "last_close": 85.9000015258789,
+          "change_pct": -1.6298038428522388,
+          "last_close": 84.5,
           "currency": "TWD",
-          "price_display": "NT$85.90",
-          "market_cap": 229820645376.0
+          "price_display": "NT$84.50",
+          "market_cap": 226075017216.0
         },
         {
           "name": "英業達",
           "ticker": "2356.TW",
           "category": "伺服器/筆電 ODM",
-          "change_pct": -0.5896226202902661,
-          "last_close": 42.150001525878906,
+          "change_pct": -0.3558754933539197,
+          "last_close": 42.0,
           "currency": "TWD",
-          "price_display": "NT$42.15",
-          "market_cap": 151212081152.0
+          "price_display": "NT$42.00",
+          "market_cap": 150673948672.0
         },
         {
           "name": "仁寶",
           "ticker": "2324.TW",
           "category": "筆電 ODM",
-          "change_pct": -0.37105891888226966,
-          "last_close": 26.850000381469727,
+          "change_pct": -2.4208551556627333,
+          "last_close": 26.200000762939453,
           "currency": "TWD",
-          "price_display": "NT$26.85",
-          "market_cap": 114303926272.0
+          "price_display": "NT$26.20",
+          "market_cap": 111536791552.0
         }
       ]
     },
     "customers": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "group": "customers",
       "title": "鴻海主要客戶",
       "base_currency": "USD",
-      "total_market_cap": 21345439837011.65,
-      "total_change_pct": 1.2480834603792812,
+      "total_market_cap": 21464487019921.97,
+      "total_change_pct": 0.5606738645334415,
       "top_gainers": [
         {
-          "name": "Google",
-          "ticker": "GOOGL",
-          "change_pct": 7.346527798511169,
-          "last_close": 295.1600036621094,
+          "name": "Dell",
+          "ticker": "DELL",
+          "change_pct": 7.49391483755569,
+          "last_close": 353.010009765625,
           "currency": "USD",
-          "price_display": "$295.16"
+          "price_display": "$353.01"
         },
         {
           "name": "HPE",
           "ticker": "HPE",
-          "change_pct": 4.420026376366646,
-          "last_close": 44.650001525878906,
+          "change_pct": 4.524068474881522,
+          "last_close": 46.66999816894531,
           "currency": "USD",
-          "price_display": "$44.65"
+          "price_display": "$46.67"
         },
         {
-          "name": "Dell",
-          "ticker": "DELL",
-          "change_pct": 3.6092891058231906,
-          "last_close": 328.3999938964844,
+          "name": "NVIDIA",
+          "ticker": "NVDA",
+          "change_pct": 2.7007505963730796,
+          "last_close": 156.6699981689453,
           "currency": "USD",
-          "price_display": "$328.40"
+          "price_display": "$156.67"
         }
       ],
       "top_losers": [
         {
           "name": "小米",
           "ticker": "1810.HK",
-          "change_pct": -4.266464891257212,
-          "last_close": 25.579999923706055,
+          "change_pct": -2.805920957271971,
+          "last_close": 24.940000534057617,
           "currency": "HKD",
-          "price_display": "HK$25.58"
+          "price_display": "HK$24.94"
         },
         {
-          "name": "Sony",
-          "ticker": "6758.T",
-          "change_pct": -2.980726131779471,
-          "last_close": 4329.0,
-          "currency": "JPY",
-          "price_display": "¥4,329"
-        },
-        {
-          "name": "Apple",
-          "ticker": "AAPL",
-          "change_pct": -1.266248796988315,
-          "last_close": 354.0,
+          "name": "Microsoft",
+          "ticker": "MSFT",
+          "change_pct": -2.4096922121923736,
+          "last_close": 475.4599914550781,
           "currency": "USD",
-          "price_display": "$354.00"
+          "price_display": "$475.46"
+        },
+        {
+          "name": "Oracle",
+          "ticker": "ORCL",
+          "change_pct": -1.0956166766789228,
+          "last_close": 109.2300033569336,
+          "currency": "USD",
+          "price_display": "$109.23"
         }
       ],
       "all": [
@@ -632,111 +632,111 @@
           "name": "Apple",
           "ticker": "AAPL",
           "category": "消費電子",
-          "change_pct": -1.266248796988315,
-          "last_close": 354.0,
+          "change_pct": -0.7937846210716809,
+          "last_close": 351.19000244140625,
           "currency": "USD",
-          "price_display": "$354.00",
-          "market_cap": 5144392499200.0
+          "price_display": "$351.19",
+          "market_cap": 5103557279744.0
         },
         {
           "name": "NVIDIA",
           "ticker": "NVDA",
           "category": "芯片",
-          "change_pct": 1.3688600461160356,
-          "last_close": 152.5500030517578,
+          "change_pct": 2.7007505963730796,
+          "last_close": 156.6699981689453,
           "currency": "USD",
-          "price_display": "$152.55",
-          "market_cap": 3683624943616.0
+          "price_display": "$156.67",
+          "market_cap": 3783110426624.0
         },
         {
           "name": "Google",
           "ticker": "GOOGL",
           "category": "雲端",
-          "change_pct": 7.346527798511169,
-          "last_close": 295.1600036621094,
+          "change_pct": 1.6330150645127903,
+          "last_close": 299.9800109863281,
           "currency": "USD",
-          "price_display": "$295.16",
-          "market_cap": 3628696862720.0
+          "price_display": "$299.98",
+          "market_cap": 3687892647936.0
         },
         {
           "name": "Microsoft",
           "ticker": "MSFT",
           "category": "雲端",
-          "change_pct": -1.1463921733821953,
-          "last_close": 487.20001220703125,
+          "change_pct": -2.4096922121923736,
+          "last_close": 475.4599914550781,
           "currency": "USD",
-          "price_display": "$487.20",
-          "market_cap": 3618042019840.0
+          "price_display": "$475.46",
+          "market_cap": 3530858430464.0
         },
         {
           "name": "Amazon",
           "ticker": "AMZN",
           "category": "雲端",
-          "change_pct": 1.8180368353371754,
-          "last_close": 258.739990234375,
+          "change_pct": 1.4454745664036295,
+          "last_close": 262.4800109863281,
           "currency": "USD",
-          "price_display": "$258.74",
-          "market_cap": 2797791084544.0
+          "price_display": "$262.48",
+          "market_cap": 2838232563712.0
         },
         {
           "name": "Meta",
           "ticker": "META",
           "category": "雲端",
-          "change_pct": 0.717048552040533,
-          "last_close": 633.469970703125,
+          "change_pct": 2.2889798523370586,
+          "last_close": 647.969970703125,
           "currency": "USD",
-          "price_display": "$633.47",
-          "market_cap": 1619302023168.0
+          "price_display": "$647.97",
+          "market_cap": 1656367480832.0
         },
         {
           "name": "Oracle",
           "ticker": "ORCL",
           "category": "雲端",
-          "change_pct": 3.089709019742065,
-          "last_close": 110.44000244140625,
+          "change_pct": -1.0956166766789228,
+          "last_close": 109.2300033569336,
           "currency": "USD",
-          "price_display": "$110.44",
-          "market_cap": 344319688704.0
+          "price_display": "$109.23",
+          "market_cap": 340547272704.0
         },
         {
           "name": "Dell",
           "ticker": "DELL",
           "category": "伺服器 OEM",
-          "change_pct": 3.6092891058231906,
-          "last_close": 328.3999938964844,
+          "change_pct": 7.49391483755569,
+          "last_close": 353.010009765625,
           "currency": "USD",
-          "price_display": "$328.40",
-          "market_cap": 208800890880.0
+          "price_display": "$353.01",
+          "market_cap": 224448266240.0
         },
         {
           "name": "Sony",
           "ticker": "6758.T",
           "category": "消費電子",
-          "change_pct": -2.980726131779471,
-          "last_close": 4329.0,
+          "change_pct": -0.462000462000462,
+          "last_close": 4309.0,
           "currency": "JPY",
-          "price_display": "¥4,329",
-          "market_cap": 157748862599.39453
+          "price_display": "¥4,309",
+          "market_cap": 156205539725.24414
         },
         {
           "name": "小米",
           "ticker": "1810.HK",
           "category": "消費電子",
-          "change_pct": -4.266464891257212,
-          "last_close": 25.579999923706055,
+          "change_pct": -2.805920957271971,
+          "last_close": 24.940000534057617,
           "currency": "HKD",
-          "price_display": "HK$25.58",
-          "market_cap": 83961560268.25586
+          "price_display": "HK$24.94",
+          "market_cap": 81849394180.72656
         },
         {
           "name": "HPE",
           "ticker": "HPE",
           "category": "伺服器 OEM",
-          "change_pct": 4.420026376366646,
-          "last_close": 44.650001525878906,
+          "change_pct": 4.524068474881522,
+          "last_close": 46.66999816894531,
           "currency": "USD",
-          "price_display": "$44.65",
-          "market_cap": 58759401472.0
+          "price_display": "$46.67",
+          "market_cap": 61417717760.0
         }
       ]
     }
