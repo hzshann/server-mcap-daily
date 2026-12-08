@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "group": "customers",
   "title": "鴻海主要客戶",
   "base_currency": "USD",
-  "total_market_cap": 20403901459714.12,
-  "total_change_pct": -2.8587366759961568,
+  "total_market_cap": 20404530758893.848,
+  "total_change_pct": 0.0038395044113961594,
   "top_gainers": [
+    {
+      "name": "Meta",
+      "ticker": "META",
+      "change_pct": 3.9795369814804102,
+      "last_close": 650.5999755859375,
+      "currency": "USD",
+      "price_display": "$650.60"
+    },
     {
       "name": "小米",
       "ticker": "1810.HK",
-      "change_pct": 1.248956000596503,
-      "last_close": 24.31999969482422,
+      "change_pct": 3.38842838418414,
+      "last_close": 25.020000457763672,
       "currency": "HKD",
-      "price_display": "HK$24.32"
+      "price_display": "HK$25.02"
     },
     {
-      "name": "Sony",
-      "ticker": "6758.T",
-      "change_pct": -0.23546032493524843,
-      "last_close": 4237.0,
-      "currency": "JPY",
-      "price_display": "¥4,237"
-    },
-    {
-      "name": "Apple",
-      "ticker": "AAPL",
-      "change_pct": -0.2825460484598192,
-      "last_close": 345.8699951171875,
+      "name": "Microsoft",
+      "ticker": "MSFT",
+      "change_pct": 1.9044460720486112,
+      "last_close": 458.57000732421875,
       "currency": "USD",
-      "price_display": "$345.87"
+      "price_display": "$458.57"
     }
   ],
   "top_losers": [
     {
-      "name": "Oracle",
-      "ticker": "ORCL",
-      "change_pct": -9.44377896534389,
-      "last_close": 97.5199966430664,
+      "name": "Dell",
+      "ticker": "DELL",
+      "change_pct": -5.921107634154424,
+      "last_close": 334.1400146484375,
       "currency": "USD",
-      "price_display": "$97.52"
+      "price_display": "$334.14"
     },
     {
       "name": "NVIDIA",
       "ticker": "NVDA",
-      "change_pct": -7.810326886882894,
-      "last_close": 138.80999755859375,
+      "change_pct": -5.720050847241502,
+      "last_close": 130.8699951171875,
       "currency": "USD",
-      "price_display": "$138.81"
+      "price_display": "$130.87"
     },
     {
-      "name": "Dell",
-      "ticker": "DELL",
-      "change_pct": -5.585086835321083,
-      "last_close": 355.1700134277344,
+      "name": "HPE",
+      "ticker": "HPE",
+      "change_pct": -4.8680223725138445,
+      "last_close": 43.970001220703125,
       "currency": "USD",
-      "price_display": "$355.17"
+      "price_display": "$43.97"
     }
   ],
   "all": [
@@ -62,111 +62,111 @@
       "name": "Apple",
       "ticker": "AAPL",
       "category": "消費電子",
-      "change_pct": -0.2825460484598192,
-      "last_close": 345.8699951171875,
+      "change_pct": 1.0379611959904949,
+      "last_close": 349.4599914550781,
       "currency": "USD",
-      "price_display": "$345.87",
-      "market_cap": 5026245771264.0
+      "price_display": "$349.46",
+      "market_cap": 5078416097280.0
     },
     {
       "name": "Google",
       "ticker": "GOOGL",
       "category": "雲端",
-      "change_pct": -2.1665273702542582,
-      "last_close": 285.3900146484375,
+      "change_pct": 0.8269334000594547,
+      "last_close": 287.75,
       "currency": "USD",
-      "price_display": "$285.39",
-      "market_cap": 3508584841216.0
-    },
-    {
-      "name": "NVIDIA",
-      "ticker": "NVDA",
-      "category": "芯片",
-      "change_pct": -7.810326886882894,
-      "last_close": 138.80999755859375,
-      "currency": "USD",
-      "price_display": "$138.81",
-      "market_cap": 3351845011456.0
+      "price_display": "$287.75",
+      "market_cap": 3537598414848.0
     },
     {
       "name": "Microsoft",
       "ticker": "MSFT",
       "category": "雲端",
-      "change_pct": -3.6629457489942023,
-      "last_close": 450.0,
+      "change_pct": 1.9044460720486112,
+      "last_close": 458.57000732421875,
       "currency": "USD",
-      "price_display": "$450.00",
-      "market_cap": 3341787594752.0
+      "price_display": "$458.57",
+      "market_cap": 3405430128640.0
+    },
+    {
+      "name": "NVIDIA",
+      "ticker": "NVDA",
+      "category": "芯片",
+      "change_pct": -5.720050847241502,
+      "last_close": 130.8699951171875,
+      "currency": "USD",
+      "price_display": "$130.87",
+      "market_cap": 3160117608448.0
     },
     {
       "name": "Amazon",
       "ticker": "AMZN",
       "category": "雲端",
-      "change_pct": -1.6461838345045812,
-      "last_close": 254.52000427246094,
+      "change_pct": 0.2907395182906128,
+      "last_close": 255.25999450683594,
       "currency": "USD",
-      "price_display": "$254.52",
-      "market_cap": 2752159940608.0
+      "price_display": "$255.26",
+      "market_cap": 2760161624064.0
     },
     {
       "name": "Meta",
       "ticker": "META",
       "category": "雲端",
-      "change_pct": -0.2884412249088718,
-      "last_close": 625.7000122070312,
+      "change_pct": 3.9795369814804102,
+      "last_close": 650.5999755859375,
       "currency": "USD",
-      "price_display": "$625.70",
-      "market_cap": 1599440158720.0
+      "price_display": "$650.60",
+      "market_cap": 1663090425856.0
     },
     {
       "name": "Oracle",
       "ticker": "ORCL",
       "category": "雲端",
-      "change_pct": -9.44377896534389,
-      "last_close": 97.5199966430664,
+      "change_pct": -2.789164976352553,
+      "last_close": 94.80000305175781,
       "currency": "USD",
-      "price_display": "$97.52",
-      "market_cap": 304038871040.0
+      "price_display": "$94.80",
+      "market_cap": 295558742016.0
     },
     {
       "name": "Dell",
       "ticker": "DELL",
       "category": "伺服器 OEM",
-      "change_pct": -5.585086835321083,
-      "last_close": 355.1700134277344,
+      "change_pct": -5.921107634154424,
+      "last_close": 334.1400146484375,
       "currency": "USD",
-      "price_display": "$355.17",
-      "market_cap": 225821622272.0
+      "price_display": "$334.14",
+      "market_cap": 212450476032.0
     },
     {
       "name": "Sony",
       "ticker": "6758.T",
       "category": "消費電子",
-      "change_pct": -0.23546032493524843,
-      "last_close": 4237.0,
+      "change_pct": -1.2036818503658249,
+      "last_close": 4186.0,
       "currency": "JPY",
-      "price_display": "¥4,237",
-      "market_cap": 153312433294.71875
+      "price_display": "¥4,186",
+      "market_cap": 151690742731.43262
     },
     {
       "name": "小米",
       "ticker": "1810.HK",
       "category": "消費電子",
-      "change_pct": 1.248956000596503,
-      "last_close": 24.31999969482422,
+      "change_pct": 3.38842838418414,
+      "last_close": 25.020000457763672,
       "currency": "HKD",
-      "price_display": "HK$24.32",
-      "market_cap": 79839692915.40234
+      "price_display": "HK$25.02",
+      "market_cap": 82151979298.41406
     },
     {
       "name": "HPE",
       "ticker": "HPE",
       "category": "伺服器 OEM",
-      "change_pct": -3.7283840104348385,
-      "last_close": 46.220001220703125,
+      "change_pct": -4.8680223725138445,
+      "last_close": 43.970001220703125,
       "currency": "USD",
-      "price_display": "$46.22",
-      "market_cap": 60825522176.0
+      "price_display": "$43.97",
+      "market_cap": 57864519680.0
     }
   ]
 }
