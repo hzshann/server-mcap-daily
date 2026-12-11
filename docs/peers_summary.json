@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "group": "peers",
   "title": "鴻海同業",
   "base_currency": "TWD",
-  "total_market_cap": 5974817996800.0,
-  "total_change_pct": -0.5375272756913421,
+  "total_market_cap": 5760650305536.0,
+  "total_change_pct": -3.5845033694419235,
   "top_gainers": [
+    {
+      "name": "廣達",
+      "ticker": "2382.TW",
+      "change_pct": -2.425373134328358,
+      "last_close": 261.5,
+      "currency": "TWD",
+      "price_display": "NT$261.50"
+    },
     {
       "name": "英業達",
       "ticker": "2356.TW",
-      "change_pct": 2.1065732861514666,
-      "last_close": 41.20000076293945,
+      "change_pct": -3.0339805263411788,
+      "last_close": 39.95000076293945,
       "currency": "TWD",
-      "price_display": "NT$41.20"
+      "price_display": "NT$39.95"
     },
     {
-      "name": "仁寶",
-      "ticker": "2324.TW",
-      "change_pct": 0.8015985950906147,
-      "last_close": 25.149999618530273,
+      "name": "鴻海",
+      "ticker": "2317.TW",
+      "change_pct": -3.286384976525822,
+      "last_close": 206.0,
       "currency": "TWD",
-      "price_display": "NT$25.15"
-    },
-    {
-      "name": "緯創",
-      "ticker": "3231.TW",
-      "change_pct": 0.6430868167202572,
-      "last_close": 156.5,
-      "currency": "TWD",
-      "price_display": "NT$156.50"
+      "price_display": "NT$206.00"
     }
   ],
   "top_losers": [
     {
-      "name": "鴻海",
-      "ticker": "2317.TW",
-      "change_pct": -1.160092807424594,
-      "last_close": 213.0,
-      "currency": "TWD",
-      "price_display": "NT$213.00"
-    },
-    {
       "name": "緯穎",
       "ticker": "6669.TW",
-      "change_pct": -0.33670033670033667,
-      "last_close": 1480.0,
+      "change_pct": -5.405405405405405,
+      "last_close": 1400.0,
       "currency": "TWD",
-      "price_display": "NT$1,480.00"
+      "price_display": "NT$1,400.00"
     },
     {
-      "name": "廣達",
-      "ticker": "2382.TW",
-      "change_pct": -0.186219739292365,
-      "last_close": 268.0,
+      "name": "緯創",
+      "ticker": "3231.TW",
+      "change_pct": -4.792332268370607,
+      "last_close": 149.0,
       "currency": "TWD",
-      "price_display": "NT$268.00"
+      "price_display": "NT$149.00"
+    },
+    {
+      "name": "仁寶",
+      "ticker": "2324.TW",
+      "change_pct": -3.7773314910544586,
+      "last_close": 24.200000762939453,
+      "currency": "TWD",
+      "price_display": "NT$24.20"
     }
   ],
   "all": [
@@ -62,71 +62,71 @@
       "name": "鴻海",
       "ticker": "2317.TW",
       "category": "ODM 龍頭",
-      "change_pct": -1.160092807424594,
-      "last_close": 213.0,
+      "change_pct": -3.286384976525822,
+      "last_close": 206.0,
       "currency": "TWD",
-      "price_display": "NT$213.00",
-      "market_cap": 2997818228736.0
+      "price_display": "NT$206.00",
+      "market_cap": 2899298222080.0
     },
     {
       "name": "廣達",
       "ticker": "2382.TW",
       "category": "筆電/伺服器 ODM",
-      "change_pct": -0.186219739292365,
-      "last_close": 268.0,
+      "change_pct": -2.425373134328358,
+      "last_close": 261.5,
       "currency": "TWD",
-      "price_display": "NT$268.00",
-      "market_cap": 1098670931968.0
+      "price_display": "NT$261.50",
+      "market_cap": 1072024059904.0
     },
     {
       "name": "緯穎",
       "ticker": "6669.TW",
       "category": "雲端伺服器",
-      "change_pct": -0.33670033670033667,
-      "last_close": 1480.0,
+      "change_pct": -5.405405405405405,
+      "last_close": 1400.0,
       "currency": "TWD",
-      "price_display": "NT$1,480.00",
-      "market_cap": 864358367232.0
+      "price_display": "NT$1,400.00",
+      "market_cap": 817636311040.0
     },
     {
       "name": "緯創",
       "ticker": "3231.TW",
       "category": "筆電/伺服器 ODM",
-      "change_pct": 0.6430868167202572,
-      "last_close": 156.5,
+      "change_pct": -4.792332268370607,
+      "last_close": 149.0,
       "currency": "TWD",
-      "price_display": "NT$156.50",
-      "market_cap": 536770314240.0
+      "price_display": "NT$149.00",
+      "market_cap": 511046483968.0
     },
     {
       "name": "和碩",
       "ticker": "4938.TW",
       "category": "消費電子 EMS",
-      "change_pct": 0.24125083782990572,
-      "last_close": 83.0999984741211,
+      "change_pct": -3.6101083695377643,
+      "last_close": 80.0999984741211,
       "currency": "TWD",
-      "price_display": "NT$83.10",
-      "market_cap": 222329389056.0
+      "price_display": "NT$80.10",
+      "market_cap": 214303064064.0
     },
     {
       "name": "英業達",
       "ticker": "2356.TW",
       "category": "伺服器/筆電 ODM",
-      "change_pct": 2.1065732861514666,
-      "last_close": 41.20000076293945,
+      "change_pct": -3.0339805263411788,
+      "last_close": 39.95000076293945,
       "currency": "TWD",
-      "price_display": "NT$41.20",
-      "market_cap": 147803963392.0
+      "price_display": "NT$39.95",
+      "market_cap": 143319629824.0
     },
     {
       "name": "仁寶",
       "ticker": "2324.TW",
       "category": "筆電 ODM",
-      "change_pct": 0.8015985950906147,
-      "last_close": 25.149999618530273,
+      "change_pct": -3.7773314910544586,
+      "last_close": 24.200000762939453,
       "currency": "TWD",
-      "price_display": "NT$25.15",
-      "market_cap": 107066802176.0
+      "price_display": "NT$24.20",
+      "market_cap": 103022534656.0
     }
   ]
 }
