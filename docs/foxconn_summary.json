@@ -1,60 +1,60 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "group": "foxconn",
   "title": "鴻海集團 + 轉投資",
   "base_currency": "TWD",
-  "total_market_cap": 7647898444111.45,
-  "total_change_pct": 0.4838443492040708,
+  "total_market_cap": 7802982567143.479,
+  "total_change_pct": 1.9877601751858636,
   "top_gainers": [
+    {
+      "name": "富鼎",
+      "ticker": "8261.TW",
+      "change_pct": 7.913665680098949,
+      "last_close": 105.0,
+      "currency": "TWD",
+      "price_display": "NT$105.00"
+    },
     {
       "name": "樺漢",
       "ticker": "6414.TW",
-      "change_pct": 8.585055643879173,
-      "last_close": 341.5,
+      "change_pct": 6.881405563689605,
+      "last_close": 365.0,
       "currency": "TWD",
-      "price_display": "NT$341.50"
+      "price_display": "NT$365.00"
     },
     {
-      "name": "鴻海",
-      "ticker": "2317.TW",
-      "change_pct": 3.009259259259259,
-      "last_close": 222.5,
+      "name": "廣宇",
+      "ticker": "2328.TW",
+      "change_pct": 5.064776613758449,
+      "last_close": 44.599998474121094,
       "currency": "TWD",
-      "price_display": "NT$222.50"
-    },
-    {
-      "name": "Sharp夏普",
-      "ticker": "6753.T",
-      "change_pct": 2.6143790849673203,
-      "last_close": 471.0,
-      "currency": "JPY",
-      "price_display": "¥471"
+      "price_display": "NT$44.60"
     }
   ],
   "top_losers": [
     {
+      "name": "Sharp夏普",
+      "ticker": "6753.T",
+      "change_pct": 0.0,
+      "last_close": 471.0,
+      "currency": "JPY",
+      "price_display": "¥471"
+    },
+    {
       "name": "臻鼎-KY",
       "ticker": "4958.TW",
-      "change_pct": -4.854368932038835,
-      "last_close": 294.0,
+      "change_pct": 0.3401360544217687,
+      "last_close": 295.0,
       "currency": "TWD",
-      "price_display": "NT$294.00"
+      "price_display": "NT$295.00"
     },
     {
-      "name": "訊芯-KY",
-      "ticker": "6451.TW",
-      "change_pct": -3.32541567695962,
-      "last_close": 203.5,
+      "name": "乙盛-KY",
+      "ticker": "5243.TW",
+      "change_pct": 1.1873269924142886,
+      "last_close": 76.69999694824219,
       "currency": "TWD",
-      "price_display": "NT$203.50"
-    },
-    {
-      "name": "富鼎",
-      "ticker": "8261.TW",
-      "change_pct": -1.418433576262951,
-      "last_close": 97.30000305175781,
-      "currency": "TWD",
-      "price_display": "NT$97.30"
+      "price_display": "NT$76.70"
     }
   ],
   "all": [
@@ -62,141 +62,141 @@
       "name": "工業富聯FII",
       "ticker": "601138.SS",
       "category": "海外子公司",
-      "change_pct": -1.1116864058510434,
-      "last_close": 38.25,
+      "change_pct": 1.615421872408021,
+      "last_close": 39.0,
       "currency": "CNY",
-      "price_display": "¥38.25",
-      "market_cap": 3758369233967.0
+      "price_display": "¥39.00",
+      "market_cap": 3822156906018.125
     },
     {
       "name": "鴻海",
       "ticker": "2317.TW",
       "category": "母公司",
-      "change_pct": 3.009259259259259,
-      "last_close": 222.5,
+      "change_pct": 2.4719101123595504,
+      "last_close": 228.0,
       "currency": "TWD",
-      "price_display": "NT$222.50",
-      "market_cap": 3131523727360.0
+      "price_display": "NT$228.00",
+      "market_cap": 3208931966976.0
     },
     {
       "name": "臻鼎-KY",
       "ticker": "4958.TW",
       "category": "直系子公司",
-      "change_pct": -4.854368932038835,
-      "last_close": 294.0,
+      "change_pct": 0.3401360544217687,
+      "last_close": 295.0,
       "currency": "TWD",
-      "price_display": "NT$294.00",
-      "market_cap": 332968984576.0
+      "price_display": "NT$295.00",
+      "market_cap": 334101544960.0
     },
     {
       "name": "鴻騰精密FIT",
       "ticker": "6088.HK",
       "category": "海外子公司",
-      "change_pct": 0.42918415410722577,
-      "last_close": 2.3399999141693115,
+      "change_pct": 1.4830545502743482,
+      "last_close": 2.3949999809265137,
       "currency": "HKD",
-      "price_display": "HK$2.34",
-      "market_cap": 70530650707.68457
+      "price_display": "HK$2.39",
+      "market_cap": 72050373030.0293
     },
     {
       "name": "帆宣",
       "ticker": "6196.TW",
       "category": "轉投資",
-      "change_pct": 0.825082508250825,
-      "last_close": 305.5,
+      "change_pct": 1.6366612111292964,
+      "last_close": 310.5,
       "currency": "TWD",
-      "price_display": "NT$305.50",
-      "market_cap": 67310673920.0
+      "price_display": "NT$310.50",
+      "market_cap": 68412321792.0
     },
     {
       "name": "鴻準",
       "ticker": "2354.TW",
       "category": "直系子公司",
-      "change_pct": -1.3948449194534014,
-      "last_close": 45.95000076293945,
+      "change_pct": 4.570181587058488,
+      "last_close": 48.04999923706055,
       "currency": "TWD",
-      "price_display": "NT$45.95",
-      "market_cap": 64765845504.0
+      "price_display": "NT$48.05",
+      "market_cap": 67725762560.0
     },
     {
       "name": "Sharp夏普",
       "ticker": "6753.T",
       "category": "轉投資",
-      "change_pct": 2.6143790849673203,
+      "change_pct": 0.0,
       "last_close": 471.0,
       "currency": "JPY",
       "price_display": "¥471",
-      "market_cap": 62296191692.765625
+      "market_cap": 61806870815.32422
     },
     {
       "name": "樺漢",
       "ticker": "6414.TW",
       "category": "直系子公司",
-      "change_pct": 8.585055643879173,
-      "last_close": 341.5,
+      "change_pct": 6.881405563689605,
+      "last_close": 365.0,
       "currency": "TWD",
-      "price_display": "NT$341.50",
-      "market_cap": 50600140800.0
+      "price_display": "NT$365.00",
+      "market_cap": 54082142208.0
     },
     {
       "name": "京鼎",
       "ticker": "3413.TW",
       "category": "直系子公司",
-      "change_pct": 0.20833333333333334,
-      "last_close": 240.5,
+      "change_pct": 2.079002079002079,
+      "last_close": 245.5,
       "currency": "TWD",
-      "price_display": "NT$240.50",
-      "market_cap": 26785927168.0
+      "price_display": "NT$245.50",
+      "market_cap": 27342807040.0
     },
     {
       "name": "訊芯-KY",
       "ticker": "6451.TW",
       "category": "轉投資",
-      "change_pct": -3.32541567695962,
-      "last_close": 203.5,
+      "change_pct": 4.914004914004914,
+      "last_close": 213.5,
       "currency": "TWD",
-      "price_display": "NT$203.50",
-      "market_cap": 23720570880.0
+      "price_display": "NT$213.50",
+      "market_cap": 24886200320.0
     },
     {
       "name": "廣宇",
       "ticker": "2328.TW",
       "category": "直系子公司",
-      "change_pct": -1.1641443332206836,
-      "last_close": 42.45000076293945,
+      "change_pct": 5.064776613758449,
+      "last_close": 44.599998474121094,
       "currency": "TWD",
-      "price_display": "NT$42.45",
-      "market_cap": 22003800064.0
-    },
-    {
-      "name": "乙盛-KY",
-      "ticker": "5243.TW",
-      "category": "轉投資",
-      "change_pct": 1.201604148923741,
-      "last_close": 75.80000305175781,
-      "currency": "TWD",
-      "price_display": "NT$75.80",
-      "market_cap": 12774492160.0
+      "price_display": "NT$44.60",
+      "market_cap": 23118243840.0
     },
     {
       "name": "正崴",
       "ticker": "2392.TW",
       "category": "轉投資",
-      "change_pct": 0.7352898896360429,
-      "last_close": 27.399999618530273,
+      "change_pct": 2.1897824446097944,
+      "last_close": 28.0,
       "currency": "TWD",
-      "price_display": "NT$27.40",
-      "market_cap": 12681375744.0
+      "price_display": "NT$28.00",
+      "market_cap": 12959070208.0
+    },
+    {
+      "name": "乙盛-KY",
+      "ticker": "5243.TW",
+      "category": "轉投資",
+      "change_pct": 1.1873269924142886,
+      "last_close": 76.69999694824219,
+      "currency": "TWD",
+      "price_display": "NT$76.70",
+      "market_cap": 12926167040.0
     },
     {
       "name": "富鼎",
       "ticker": "8261.TW",
       "category": "直系子公司",
-      "change_pct": -1.418433576262951,
-      "last_close": 97.30000305175781,
+      "change_pct": 7.913665680098949,
+      "last_close": 105.0,
       "currency": "TWD",
-      "price_display": "NT$97.30",
-      "market_cap": 11566829568.0
+      "price_display": "NT$105.00",
+      "market_cap": 12482190336.0
     }
   ]
 }
