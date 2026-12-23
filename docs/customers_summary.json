@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "group": "customers",
   "title": "鴻海主要客戶",
   "base_currency": "USD",
-  "total_market_cap": 21000008617741.777,
-  "total_change_pct": 1.4339057068012773,
+  "total_market_cap": 20881443698325.49,
+  "total_change_pct": 1.4421681575588814,
   "top_gainers": [
     {
       "name": "Google",
@@ -33,12 +33,12 @@
   ],
   "top_losers": [
     {
-      "name": "小米",
-      "ticker": "1810.HK",
-      "change_pct": -0.8097196630031673,
-      "last_close": 24.5,
-      "currency": "HKD",
-      "price_display": "HK$24.50"
+      "name": "Sony",
+      "ticker": "6758.T",
+      "change_pct": 0.09394081728511039,
+      "last_close": 4262.0,
+      "currency": "JPY",
+      "price_display": "¥4,262"
     },
     {
       "name": "NVIDIA",
@@ -66,7 +66,7 @@
       "last_close": 342.010009765625,
       "currency": "USD",
       "price_display": "$342.01",
-      "market_cap": 4970151673856.0
+      "market_cap": 4963321774080.0
     },
     {
       "name": "Google",
@@ -76,7 +76,7 @@
       "last_close": 290.1600036621094,
       "currency": "USD",
       "price_display": "$290.16",
-      "market_cap": 3567226978304.0
+      "market_cap": 3564276547584.0
     },
     {
       "name": "Microsoft",
@@ -86,7 +86,7 @@
       "last_close": 458.760009765625,
       "currency": "USD",
       "price_display": "$458.76",
-      "market_cap": 3406840987648.0
+      "market_cap": 3407954837504.0
     },
     {
       "name": "NVIDIA",
@@ -96,7 +96,7 @@
       "last_close": 141.44000244140625,
       "currency": "USD",
       "price_display": "$141.44",
-      "market_cap": 3394560065536.0
+      "market_cap": 3238319882240.0
     },
     {
       "name": "Amazon",
@@ -106,7 +106,7 @@
       "last_close": 269.6199951171875,
       "currency": "USD",
       "price_display": "$269.62",
-      "market_cap": 2915438166016.0
+      "market_cap": 2950148390912.0
     },
     {
       "name": "Meta",
@@ -116,7 +116,7 @@
       "last_close": 722.489990234375,
       "currency": "USD",
       "price_display": "$722.49",
-      "market_cap": 1846858612736.0
+      "market_cap": 1871270772736.0
     },
     {
       "name": "Oracle",
@@ -126,7 +126,7 @@
       "last_close": 120.9800033569336,
       "currency": "USD",
       "price_display": "$120.98",
-      "market_cap": 379810316288.0
+      "market_cap": 370643107840.0
     },
     {
       "name": "Dell",
@@ -136,27 +136,27 @@
       "last_close": 355.67999267578125,
       "currency": "USD",
       "price_display": "$355.68",
-      "market_cap": 221777920000.0
+      "market_cap": 217438142464.0
     },
     {
       "name": "Sony",
       "ticker": "6758.T",
       "category": "消費電子",
-      "change_pct": 1.380952380952381,
-      "last_close": 4258.0,
+      "change_pct": 0.09394081728511039,
+      "last_close": 4262.0,
       "currency": "JPY",
-      "price_display": "¥4,258",
-      "market_cap": 153282209073.1172
+      "price_display": "¥4,262",
+      "market_cap": 153421449534.72656
     },
     {
       "name": "小米",
       "ticker": "1810.HK",
       "category": "消費電子",
-      "change_pct": -0.8097196630031673,
-      "last_close": 24.5,
+      "change_pct": 0.8994326612333481,
+      "last_close": 24.68000030517578,
       "currency": "HKD",
-      "price_display": "HK$24.50",
-      "market_cap": 80405756380.66113
+      "price_display": "HK$24.68",
+      "market_cap": 80900910422.7627
     },
     {
       "name": "HPE",
@@ -166,7 +166,7 @@
       "last_close": 48.459999084472656,
       "currency": "USD",
       "price_display": "$48.46",
-      "market_cap": 63655931904.0
+      "market_cap": 63747883008.0
     }
   ]
 }
