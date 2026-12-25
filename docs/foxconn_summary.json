@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "group": "foxconn",
   "title": "鴻海集團 + 轉投資",
   "base_currency": "TWD",
-  "total_market_cap": 7489826555296.555,
-  "total_change_pct": 1.4415287209505785,
+  "total_market_cap": 7367966191066.768,
+  "total_change_pct": -0.44297966316146564,
   "top_gainers": [
     {
       "name": "帆宣",
@@ -33,28 +33,28 @@
   ],
   "top_losers": [
     {
+      "name": "工業富聯FII",
+      "ticker": "601138.SS",
+      "change_pct": -3.1650744859942845,
+      "last_close": 35.4900016784668,
+      "currency": "CNY",
+      "price_display": "¥35.49"
+    },
+    {
+      "name": "Sharp夏普",
+      "ticker": "6753.T",
+      "change_pct": -2.494802494802495,
+      "last_close": 469.0,
+      "currency": "JPY",
+      "price_display": "¥469"
+    },
+    {
       "name": "訊芯-KY",
       "ticker": "6451.TW",
       "change_pct": -1.6216216216216217,
       "last_close": 182.0,
       "currency": "TWD",
       "price_display": "NT$182.00"
-    },
-    {
-      "name": "樺漢",
-      "ticker": "6414.TW",
-      "change_pct": -1.6150740242261103,
-      "last_close": 365.5,
-      "currency": "TWD",
-      "price_display": "NT$365.50"
-    },
-    {
-      "name": "正崴",
-      "ticker": "2392.TW",
-      "change_pct": -0.9191176212782686,
-      "last_close": 26.950000762939453,
-      "currency": "TWD",
-      "price_display": "NT$26.95"
     }
   ],
   "all": [
@@ -62,11 +62,11 @@
       "name": "工業富聯FII",
       "ticker": "601138.SS",
       "category": "海外子公司",
-      "change_pct": 0.6311733010542655,
-      "last_close": 36.66999816894531,
+      "change_pct": -3.1650744859942845,
+      "last_close": 35.4900016784668,
       "currency": "CNY",
-      "price_display": "¥36.67",
-      "market_cap": 3600429284767.2188
+      "price_display": "¥35.49",
+      "market_cap": 3480275380045.75
     },
     {
       "name": "鴻海",
@@ -96,7 +96,7 @@
       "last_close": 2.309999942779541,
       "currency": "HKD",
       "price_display": "HK$2.31",
-      "market_cap": 69348598995.58594
+      "market_cap": 69274625965.1875
     },
     {
       "name": "鴻準",
@@ -122,11 +122,11 @@
       "name": "Sharp夏普",
       "ticker": "6753.T",
       "category": "轉投資",
-      "change_pct": 2.1231422505307855,
-      "last_close": 481.0,
+      "change_pct": -2.494802494802495,
+      "last_close": 469.0,
       "currency": "JPY",
-      "price_display": "¥481",
-      "market_cap": 62994191149.75
+      "price_display": "¥469",
+      "market_cap": 61361704671.83008
     },
     {
       "name": "樺漢",
